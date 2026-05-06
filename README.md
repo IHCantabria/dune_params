@@ -16,6 +16,7 @@ The package is designed for operational coastal datasets where profiles are stor
 
 `pybeach==0.1.3` works only in a Python 3.9 environment with `scikit-learn==0.24.2`. The recommended installation is therefore:
 
+```bash
 git clone https://github.com/IHCantabria/dune_params.git
 cd dune_params
 
@@ -23,16 +24,18 @@ conda env create -f environment-pybeach.yml
 conda activate dunes_pybeach
 
 pip install -e ".[pybeach,examples]"
-
+```
 ---
 
 ### Install directly from GitHub
 
+```bash
 conda create -n dunes_pybeach python=3.9
 conda activate dunes_pybeach
 
 pip install "scikit-learn>=0.24.2,<0.25"
 pip install "dune-params[pybeach,examples] @ git+https://github.com/IHCantabria/dune_params.git"
+```
 
 ## Input data
 
