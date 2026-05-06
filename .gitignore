@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv
+*.egg-info/
+build/
+dist/
+examples/outputs/
+outputs*/
+.DS_Store
+examples/outputs/
+gdf_bat_lucas 1.parquet

@@ -1,0 +1,10 @@
+include README.md
+include LICENSE
+include environment-pybeach.yml
+include examples/README.md
+recursive-include examples/notebooks *.ipynb
+include examples/data/cantabria/profiles_35m_checked.parquet
+include examples/data/cantabria/defensas_costeras.gpkg
+recursive-exclude examples/outputs *
+recursive-exclude **/__pycache__ *
+recursive-exclude ** *.pyc
